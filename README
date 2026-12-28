@@ -1,0 +1,45 @@
+# 🤖 Mimi Chatbot
+
+A mini ChatGPT-style assistant built with an open-source LLM, RAG, and a Gradio chat UI. Runs free on Google Colab (T4 GPU).
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kalvimalar5/mimi-chatbot/blob/main/chatbot.ipynb)
+
+## ✨ Features
+
+- 💬 Natural chat using Qwen2.5-1.5B-Instruct
+- 📄 Ask questions about your own PDF/TXT files (RAG)
+- 🎨 Text-to-image generation with SD-Turbo (`draw a robot ambulance`)
+- 🌐 Shareable public chat link via Gradio
+
+## 🧠 How it works
+
+1. Documents are split into chunks and embedded (all-MiniLM-L6-v2)
+2. FAISS finds the chunks closest to your question
+3. Chunks and question go to the LLM, which gives a grounded answer
+
+## 🛠️ Tech Stack
+
+Python, PyTorch, Hugging Face Transformers, Diffusers, Sentence-Transformers, FAISS, Gradio
+
+## 🚀 Run it
+
+1. Click the **Open in Colab** badge
+2. Runtime → Change runtime type → **T4 GPU**
+3. Run all cells in order
+4. Open the public Gradio link and start chatting
+
+## 💡 Usage
+
+- `hi, how are you?` → normal chat
+- Upload a PDF, then ask about its content
+- `draw a cute cat wearing sunglasses` → generates an image
+
+## 🔮 Planned
+
+- Image captioning (image to text)
+- Sentiment analysis with emoji reactions
+- Streaming replies
+
+## 👩‍💻 Author
+
+**Kalvimalar S**, ECE final-year student
